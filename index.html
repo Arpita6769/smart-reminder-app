@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Smart Reminder App</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body>
+        <div class = "container">
+        <h1>⏰ Smart Reminder</h1>
+<p class="subtitle">
+    Never miss an important task
+</p>
+<h3 id="count"></h3>
+
+        <div class = "form">
+            <input type = "text" id = "title" placeholder = "Reminder title"/>
+            <input type = "time" id = "time" />
+         <select id="repeatType">
+             <option value="oneTime">One Time</option>
+            <option value="daily">Daily</option>
+            <option value="weekly">Weekly</option>
+            <option value="monthly">Monthly</option>
+            <option value="interval">Every X Days</option>
+        </select>
+        <div id="extraFields"></div>
+            <button id = "addBtn">Add Reminder</button>
+
+        </div>
+
+        <div id = "reminderList"></div>
+        </div>
+
+        <script src = "script.js"></script>
+    </body>
+</html>
